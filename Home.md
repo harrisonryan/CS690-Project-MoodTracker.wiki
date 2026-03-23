@@ -1,0 +1,104 @@
+# Mood Tracker Project
+
+---
+
+## Assigned Scenario (Summarized from Module 8 Feedback Received)
+
+Emma wakes up feeling unusually tired and irritable recently. She wonders if it’s because she stayed up late watching a movie or skipped her workout. Throughout the day, she begins to question whether her habits, such as sleep, food, and even weather, are affecting her recent moods she's experiencing. She realizes that she struggles to remember these details consistently and wants a solution to track her daily mood and activities to identify patterns over time.
+
+---
+
+## Business Requirement
+
+The system must help the end users track their daily mood and related lifestyle attributing factors so they can identify patterns that may affect their emotional well-being and make better decisions.
+
+---
+
+## Use Cases
+
+### UC-1: Record Daily Mood Entry
+The user records their mood for that particular day.
+
+### UC-2: Record Daily Activities and Wellness Factors
+The user records factors such as sleep, activities, and other daily mood influencers.
+
+### UC-3: View Past Mood and Activity Entries
+The user has the ability to view previously recorded entries.
+
+### UC-4: Identify Mood Patterns
+The user analyzes trends between mood and recorded factors.
+
+### UC-5: Update or Delete an Entry
+The user edits or removes an existing entry/ies.
+
+---
+
+## Functional Requirements
+
+### UC-1: Record Daily Mood Entry
+- [FR-1: Create new daily entry](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/1)
+- [FR-2: Record mood rating](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/3)
+
+### UC-2: Record Daily Activities and Wellness Factors
+- [FR-3: Record sleep](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/4)
+- [FR-4: Record activities](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/5)
+
+### UC-3: View Past Mood and Activity Entries
+- [FR-5: View list of entries](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/7)
+- [FR-6: View entry details](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/6)
+
+### UC-4: Identify Mood Patterns
+- [FR-7: Summarize mood trends](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/8)
+- [FR-8: Show relationships between mood and factors](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/9)
+
+### UC-5: Update or Delete an Entry
+- [FR-9: Edit entry](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/10)
+- [FR-10: Delete entry](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/13)
+
+---
+
+## Non-Functional Requirements
+
+- [NFR-1: Usability](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/2)  
+- [NFR-2: Performance](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/11)  
+- [NFR-3: Reliability](https://github.com/harrisonryan/CS690-Project-MoodTracker/issues/12)  
+
+---
+
+## Constraints
+
+- The user interface must be console-based  
+- The system must be built using C# and .NET 10  
+- The project must be maintained in a GitHub repository  
+- Requirements must be tracked using GitHub Issues  
+- Documentation must be stored in the GitHub Wiki  
+
+---
+
+## Prioritization
+
+### High Priority Use Cases
+- UC-1: Record Daily Mood Entry  
+- UC-2: Record Daily Activities  
+- UC-3: View Entries  
+
+These are the core features required for the application to function at a basic level.
+
+### Medium Priority Use Cases
+- UC-4: Identify Mood Patterns  
+- UC-5: Update/Delete Entries  
+
+These add additional value but depend on having existing data.
+
+### Functional Requirement Priorities
+- High: FR-1 through FR-6  
+- Medium: FR-7 through FR-10  
+
+Core tracking and viewing features are prioritized first before analysis and editing.
+
+### Non-Functional Requirement Priorities
+- High: Usability  
+- Medium: Performance  
+- Medium: Reliability  
+
+### Core Focus: The system must be easy to use first, then ensure it performs efficiently and reliably.

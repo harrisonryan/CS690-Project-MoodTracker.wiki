@@ -69,7 +69,7 @@ The user edits or removes an existing entry/ies.
 
 <img width="822" height="569" alt="Screenshot 2026-03-23 at 8 47 56 PM" src="https://github.com/user-attachments/assets/e5fc0410-93a9-4592-b26c-332d77e2fc14" />
 
---
+---
 
 ## Constraints
 

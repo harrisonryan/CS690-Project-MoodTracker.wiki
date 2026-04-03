@@ -65,9 +65,33 @@ The user edits or removes an existing entry/ies.
 
 ---
 
-## Prototype
+## Prototype Diagram
 
 <img width="822" height="569" alt="Screenshot 2026-03-23 at 8 47 56 PM" src="https://github.com/user-attachments/assets/e5fc0410-93a9-4592-b26c-332d77e2fc14" />
+
+---
+
+## User Interface (UI) Design
+
+<img width="394" height="269" alt="Screenshot 2026-04-03 at 11 17 04 AM" src="https://github.com/user-attachments/assets/c1c59cb4-ad2e-4b65-b3c1-acd715fdee64" />
+
+---
+
+## Architecture Diagram
+
+<img width="544" height="690" alt="ArchitectureDiagram" src="https://github.com/user-attachments/assets/57fc2916-8dc7-4cb3-8154-b860234e9609" />
+
+---
+
+## Activity Diagrams (UC-1 to UC-5)
+
+<img width="747" height="645" alt="Screenshot 2026-03-30 at 11 05 00 AM" src="https://github.com/user-attachments/assets/d160f25e-b8b9-486e-8d71-655b35fa0a4c" />
+
+---
+
+## Domain Model
+
+<img width="548" height="289" alt="Screenshot 2026-03-29 at 7 55 15 PM" src="https://github.com/user-attachments/assets/277673f8-5dde-409d-a673-0489adb829b3" />
 
 ---
 

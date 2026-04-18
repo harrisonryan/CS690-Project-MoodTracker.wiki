@@ -17,6 +17,11 @@ cd CS690-Project-MoodTracker
 - Launch Codespaces via GitHub Repo
 - Use Build & Run Commands Below to Launch
 
+### Option 4: Use GitHub Desktop
+- Navigate to: https://github.com/harrisonryan/CS690-Project-MoodTracker
+- Click "Code" then "Open with GitHub Desktop"
+- Follow Prompts in GitHub Desktop
+
 ## Build and Run
 
 dotnet restore  

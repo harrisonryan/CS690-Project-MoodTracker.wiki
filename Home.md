@@ -130,7 +130,7 @@ These add additional value but depend on having existing data.
 - FR-6: View Entry Details
 
 - Medium: FR-7 through FR-10 
--
+- (At Later Iteration)
 
 Core tracking and viewing features are prioritized first before analysis and editing.
 

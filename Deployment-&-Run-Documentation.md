@@ -35,3 +35,10 @@ The Mood Tracker menu will appear in the terminal.
 - Ensure .NET SDK is installed
 - Ensure you are in the correct folder
 - If no entries appear, add one first
+
+## Running Automated Tests
+
+To verify the application and test modules, run the following command from the project root:
+
+```bash
+dotnet test CS690-Project-MoodTracker.slnx

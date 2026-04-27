@@ -2,6 +2,7 @@
 
 ## Prerequisites
 - .NET 10 SDK installed in related IDE
+- Git Installed (optional, only if using Clone Method)
 
 ## Download the Application
 
@@ -38,7 +39,7 @@ The Mood Tracker menu will appear in the terminal.
 
 ## Running Automated Tests
 
-Before you run the Automated Test, the expected result should be returned via terminal as:
+Expected Automated Test Result:
 
 `Test summary: total: 7, failed: 0, succeeded: 7, skipped: 0`
 

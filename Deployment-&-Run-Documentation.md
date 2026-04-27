@@ -38,11 +38,11 @@ The Mood Tracker menu will appear in the terminal.
 
 ## Running Automated Tests
 
-To verify the application and test modules, run the following command from the project root:
-
 Before you run the Automated Test, the expected result should be returned via terminal as:
 
 `Test summary: total: 7, failed: 0, succeeded: 7, skipped: 0`
+
+To verify the application and test modules, run the following command from the project root:
 
 ```bash
 dotnet test CS690-Project-MoodTracker.slnx

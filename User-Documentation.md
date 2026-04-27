@@ -31,7 +31,7 @@ The Mood Tracker application allows users to record and track their daily mood, 
 7. View Mood Insight
 8. Exit
 
-## Add New Entry (FR-1)
+## FR-1: Add New Entry
 1. Select `Option 1`  
 2. Enter date or press Enter for today  
 3. Enter mood rating  
@@ -40,28 +40,28 @@ The Mood Tracker application allows users to record and track their daily mood, 
 6. Enter notes  
 7. Entry is saved  
 
-## Record Mood Rating (FR-2)
+## FR-2: Record Mood Rating
 - During Add New Entry, the user enters a mood rating from 1–10.
 - This data collection allows the application to track emotional trends over time.
 
-## Record Sleep Hours (FR-3)
+## FR-3: Record Sleep Hours
 - During Add New Entry, the user enters the number of hours slept.
 - This supports mood pattern analysis and insight generation.
 
-## Record Activities (FR-4)
+## FR-4: Record Activities
 - During Add New Entry, the user records major daily activities.
 - This helps provide context for analyzing mood changes.
 
-## View All Entries (FR-5)
+## FR-5: View All Entries
 - Select `Option 2` 
 - Displays all saved entries  
 
-## View Entry Details (FR-6)
+## FR-6: View Entry Details
 - Select `Option 3`
 - Enter `Entry ID`  
 - Displays full details
 
-## View Mood Summary (FR-7)
+## FR-7: View Mood Summary
 1. Select `View Mood Summary` from the main menu.
 2. The application displays:
    - Total entries
@@ -70,21 +70,21 @@ The Mood Tracker application allows users to record and track their daily mood, 
    - Highest mood day
    - Lowest mood day
 
-## View Mood Insight (FR-8)
+## FR-8: View Mood Insight
 1. Select `View Mood Insight` from the main menu.
 2. The application compares mood ratings between:
    - Days with 7 or more hours of sleep
    - Days with less than 7 hours of sleep
 3. The result helps users identify whether sleep may be related to mood.
 
-## Edit Entry (FR-9)
+## FR-9: Edit Entry
 1. Select `Edit Entry` from the main menu.
 2. The application will display the list of saved entries.
 3. Enter the ID of the entry you want to update.
 4. Enter the updated date, mood rating, sleep hours, activities, and notes.
 5. The application saves the updated entry.
 
-## Delete Entry (FR-10)
+## FR-10: Delete Entry
 1. Select `Delete Entry` from the main menu.
 2. The application will display the list of saved entries.
 3. Enter the ID of the entry you want to delete.

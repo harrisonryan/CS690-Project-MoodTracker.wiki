@@ -121,16 +121,16 @@ These are the core features required for the application to function at a basic 
 These add additional value but depend on having existing data.
 
 ### Functional Requirement Priorities
-- High: FR-1 through FR-6  
 - FR-1: Create Ability for EU to Add Daily Self-Reflection Entries
 - FR-2: Record Mood: Rating System
 - FR-3: Sleep Recording
 - FR-4: Record Activities
 - FR-5: View List of Entries
 - FR-6: View Entry Details
-
-- Medium: FR-7 through FR-10 
-- (At Later Iteration)
+- FR-7: Summarize Mood Trends
+- FR-8: Show Relationships Between Moods & Factors
+- FR-9: Edit Entry
+- FR-10: Delete Entry
 
 Core tracking and viewing features are prioritized first before analysis and editing.
 

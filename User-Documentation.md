@@ -32,7 +32,7 @@ The Mood Tracker application allows users to record and track their daily mood, 
 8. Exit
 
 ## Add New Entry (FR-1)
-1. Select `option 1`  
+1. Select `Option 1`  
 2. Enter date or press Enter for today  
 3. Enter mood rating  
 4. Enter sleep hours  
@@ -58,7 +58,7 @@ The Mood Tracker application allows users to record and track their daily mood, 
 
 ## View Entry Details (FR-6)
 - Select `Option 3`
-- Enter `entry ID`  
+- Enter `Entry ID`  
 - Displays full details
 
 ## View Mood Summary (FR-7)

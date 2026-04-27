@@ -11,11 +11,14 @@ The Mood Tracker application allows users to record and track their daily mood, 
 - Add notes
 - View all entries
 - View entry details
+- Edit Entries
+- Delete Entries
+- Summarize Data from Recent Entries
 
 ## Running the Application
 1. Open a terminal in the project folder
 2. Run:
-   dotnet run
+   `dotnet run`
 3. The main menu will appear
 
 ## Main Menu Options
@@ -25,7 +28,7 @@ The Mood Tracker application allows users to record and track their daily mood, 
 4. Exit  
 
 ## Add New Entry
-1. Select option 1  
+1. Select `option 1`  
 2. Enter date or press Enter for today  
 3. Enter mood rating  
 4. Enter sleep hours  
@@ -68,10 +71,10 @@ The Mood Tracker application allows users to record and track their daily mood, 
 3. The result helps users identify whether sleep may be related to mood.
 
 ## View All Entries
-- Select option 2  
+- Select `option 2` 
 - Displays all saved entries  
 
 ## View Entry Details
-- Select option 3  
-- Enter entry ID  
+- Select `option 3`
+- Enter `entry ID`  
 - Displays full details  

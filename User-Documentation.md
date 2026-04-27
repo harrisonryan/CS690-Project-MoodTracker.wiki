@@ -33,6 +33,40 @@ The Mood Tracker application allows users to record and track their daily mood, 
 6. Enter notes  
 7. Entry is saved  
 
+## Edit Entry
+
+1. Select `Edit Entry` from the main menu.
+2. The application will display the list of saved entries.
+3. Enter the ID of the entry you want to update.
+4. Enter the updated date, mood rating, sleep hours, activities, and notes.
+5. The application saves the updated entry.
+
+## Delete Entry
+
+1. Select `Delete Entry` from the main menu.
+2. The application will display the list of saved entries.
+3. Enter the ID of the entry you want to delete.
+4. Confirm deletion by typing `y`.
+5. The selected entry is removed.
+
+## View Mood Summary
+
+1. Select `View Mood Summary` from the main menu.
+2. The application displays:
+   - Total entries
+   - Average mood
+   - Average sleep
+   - Highest mood day
+   - Lowest mood day
+
+## View Mood Insight
+
+1. Select `View Mood Insight` from the main menu.
+2. The application compares mood ratings between:
+   - Days with 7 or more hours of sleep
+   - Days with less than 7 hours of sleep
+3. The result helps users identify whether sleep may be related to mood.
+
 ## View All Entries
 - Select option 2  
 - Displays all saved entries  
